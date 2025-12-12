@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Checkout</title>
+
+    <!-- This code is needed for responsive design to work.
+      (Responsive design = make the website look good on
+      smaller screen sizes like a phone or a tablet). -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Load a font called Roboto from Google Fonts. -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <!-- Here are the CSS files for this page. -->
+    <link rel="stylesheet" href="Styles/checkout-header.css">
+    <link rel="stylesheet" href="Styles/checkout.css">
+    <link rel="stylesheet" href="Styles/general.css">
+    <link rel="stylesheet" href="Styles/footer.css">
+    <link rel="stylesheet" href="Styles/header.css">
+    <link rel="stylesheet" href="Styles/querry.css">
+  <body>
+    <div class="checkout-header">
+      <div class="header-content">
+        <div class="checkout-header-left-section">
+          <a href="index.html">
+            <img class="amazon-logo" src="/public/icons_and_logos/1762125587213.png">
+            <!--<img class="amazon-mobile-logo" src="images/amazon-mobile-logo.png"> -->
+          </a>
+        </div>
+
+        <div class="checkout-header-middle-section">
+          Checkout (<a id="checkout-count" class="return-to-home-link"
+            href="index.html">3 items</a>)
+        </div>
+
+        <div class="checkout-header-right-section">
+          <img src="/public/icons_and_logos/checkout_lock_icon.png">
+        </div>
+      </div>
+    </div>
+
+    <div class="main">
+      <div class="page-title">Review your order</div>
+
+      <div class="checkout-grid">
+        <div class="order-summary js-order-summary">
+          <div class="cart-item-container">
+            <div class="delivery-date">
+              Delivery date: Tuesday, June 21
+            </div>
+
+            <div class="cart-item-details-grid">
+              <img class="product-image"
+                src="/public/images/feature_watch_2.jpeg">
+
+              <div class="cart-item-details">
+                <div class="product-name">
+                  Black and Gray Athletic Cotton Socks - 6 Pairs
+                </div>
+                <div class="product-price">
+                  $10.90
+                </div>
+                <div class="product-quantity">
+                  <span>
+                    Quantity: <span class="quantity-label">2</span>
+                  </span>
+                  <span class="update-quantity-link link-primary">
+                    Update
+                  </span>
+                  <span class="delete-quantity-link link-primary">
+                    Delete
+                  </span>
+                </div>
+              </div>
+
+              <div class="delivery-options">
+                <div class="delivery-options-title">
+                  Choose a delivery option:
+                </div>
+                <div class="delivery-option">
+                  <input type="radio" checked
+                    class="delivery-option-input"
+                    name="delivery-option-1">
+                  <div>
+                    <div class="delivery-option-date">
+                      Tuesday, June 21
+                    </div>
+                    <div class="delivery-option-price">
+                      FREE Shipping
+                    </div>
+                  </div>
+                </div>
+                <div class="delivery-option">
+                  <input type="radio"
+                    class="delivery-option-input"
+                    name="delivery-option-1">
+                  <div>
+                    <div class="delivery-option-date">
+                      Wednesday, June 15
+                    </div>
+                    <div class="delivery-option-price">
+                      $4.99 - Shipping
+                    </div>
+                  </div>
+                </div>
+                <div class="delivery-option">
+                  <input type="radio"
+                    class="delivery-option-input"
+                    name="delivery-option-1">
+                  <div>
+                    <div class="delivery-option-date">
+                      Monday, June 13
+                    </div>
+                    <div class="delivery-option-price">
+                      $9.99 - Shipping
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="cart-item-container">
+            <div class="delivery-date">
+              Delivery date: Wednesday, June 15
+            </div>
+
+            <div class="cart-item-details-grid">
+              <img class="product-image"
+                src="/public/images/head_warmer.jpeg">
+
+              <div class="cart-item-details">
+                <div class="product-name">
+                  Intermediate Size Basketball
+                </div>
+                <div class="product-price">
+                  $20.95
+                </div>
+                <div class="product-quantity">
+                  <span>
+                    Quantity: <span class="quantity-label">1</span>
+                  </span>
+                  <span class="update-quantity-link link-primary">
+                    Update
+                  </span>
+                  <span class="delete-quantity-link link-primary">
+                    Delete
+                  </span>
+                </div>
+              </div>
+
+              <div class="delivery-options">
+                <div class="delivery-options-title">
+                  Choose a delivery option:
+                </div>
+
+                <div class="delivery-option">
+                  <input type="radio" class="delivery-option-input"
+                    name="delivery-option-2">
+                  <div>
+                    <div class="delivery-option-date">
+                      Tuesday, June 21
+                    </div>
+                    <div class="delivery-option-price">
+                      FREE Shipping
+                    </div>
+                  </div>
+                </div>
+                <div class="delivery-option">
+                  <input type="radio" checked class="delivery-option-input"
+                    name="delivery-option-2">
+                  <div>
+                    <div class="delivery-option-date">
+                      Wednesday, June 15
+                    </div>
+                    <div class="delivery-option-price">
+                      $4.99 - Shipping
+                    </div>
+                  </div>
+                </div>
+                <div class="delivery-option">
+                  <input type="radio" class="delivery-option-input"
+                    name="delivery-option-2">
+                  <div>
+                    <div class="delivery-option-date">
+                      Monday, June 13
+                    </div>
+                    <div class="delivery-option-price">
+                      $9.99 - Shipping
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="payment-summary js-payment-summary" >
+        </div>
+      </div>
+    </div>
+    <footer>
+      <div class="footer-section-1">
+        <p class="p1">
+          Why Buy From <span>Shopora?</span>
+        </p>
+        <p class="p2">
+          We remain the only authorized retailers of the fossil brands. We carry exclusive products and extend the international warranty from the manufacturer for up to two years
+        </p>
+        <a href="#"><button>Learn More</button></a>
+      </div>
+
+      <div class="footer-section-2">
+        <p class="p1">FREQUENTLY ASKED QUSTIONS</p>
+        <p class="p2">
+          About Shopora
+        </p>
+      </div>
+
+      <div class="footer-section-3">
+        <div class="footer-grid-container">
+          <div class="footer-grid-first-section">
+            <img src="/public/icons_and_logos/logo_white.png" class="logo white-logo">
+          </div>
+          <div class="footer-grid-second-section">
+            <div class="footer-grid-header">About Us</div>
+            <div class="about-us">Shopora is the official retail patner for fossil group. We are ;eading Clothing stores</div>
+          </div>
+          <div class="footer-grid-third-section">
+            <div class="footer-grid-header">Key Collections</div>
+            <div>
+              <li><a href="#about">T-shirts</a></li>
+              <li><a href="#experience">Sweater</a></li>
+              <li><a href="#projects">Pants</a></li>
+              <li><a href="#contact">Underwears</a></li>
+              <li><a href="#contact">Overshirts</a></li>
+              <li><a href="#contact">Bags</a></li>
+              <li><a href="#contact">Jewelries</a></li>
+              <li><a href="#contact">Footwear</a></li>
+            </div>
+          </div>
+          <div class="footer-grid-fourth-section">
+            <div class="footer-grid-header">Quick Links</div>
+            <div>
+              <li><a href="#about">T-shirts</a></li>
+              <li><a href="#experience">Sweater</a></li>
+              <li><a href="#projects">Pants</a></li>
+              <li><a href="#contact">Underwears</a></li>
+              <li><a href="#contact">Overshirts</a></li>
+              <li><a href="#contact">Bags</a></li>
+              <li><a href="#contact">Jewelries</a></li>
+              <li><a href="#contact">Footwear</a></li>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="https://unpkg.com/supersimpledev@1.0.1/hello.js"></script>
+
+    
+    <Script type="module" src="checkout.js"></Script>
+    
+    
+  </body>
+</html>

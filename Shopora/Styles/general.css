@@ -1,0 +1,51 @@
+body{
+  margin: 0px;
+  color: rgb(33, 33, 33);
+  font-family: Assistant, sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  box-sizing: border-box;
+}
+
+
+button{
+  cursor: pointer;
+}
+
+input, select, button {
+  font-family: Assistant, Arial;
+}
+
+.button-primary {
+  color: white;
+  background-color: rgb(0, 0, 0);
+  max-width: 200px;
+  align-self:center;
+  border: 1px solid ;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 0 2px 5px rgba(213, 217, 217, 0.5);
+}
+
+.button-primary:hover {
+  background-color: rgb(0, 0, 0, 0.85);
+  border: 2px solid black;
+}
+
+.button-primary:active {
+  background: rgb(0, 0, 0, 0.7);
+  border-color: black;
+  box-shadow: none;
+}
+
+select {
+  color: rgb(33, 33, 33);
+  background-color: rgb(240, 240, 240);
+  border: 1px solid rgb(213, 217, 217);
+  border-radius: 8px;
+  padding: 3px 5px;
+  font-size: 15px;
+  cursor: pointer;
+  box-shadow: 0 2px 5px rgba(213, 217, 217, 0.5);
+}
